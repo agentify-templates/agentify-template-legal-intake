@@ -1,0 +1,14 @@
+# Agentify starter: Law firm intake assistant (https://agentify.fyi/templates/legal-intake)
+# runsOn: agentcore
+# channels: embed
+# The system prompt is filled in by Agentify when you create the project from the template.
+version: "1"
+name: "Law firm intake assistant"
+framework: strands
+config:
+  agentSlug: legal-intake
+model:
+  provider: bedrock-default
+  modelId: us.anthropic.claude-haiku-4-5-20251001-v1:0
+prompts:
+  system: ""
